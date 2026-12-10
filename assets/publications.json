@@ -1,0 +1,352 @@
+[
+  {
+    "year": 2026,
+    "citations": 25,
+    "title": "Accurately recognizing driver emotions through using CNN fused features and NasNet-large model",
+    "venue": "Alexandria Engineering Journal",
+    "authors": "K Zaman, R Khan, G Zengkang, SU Khan, F Ali, T Hussain"
+  },
+  {
+    "year": 2026,
+    "citations": 2,
+    "title": "Distinguishing Human-Generated and AI-Generated Academic Writing: A Machine Learning Benchmark Study",
+    "venue": "VFAST Transactions on Software Engineering",
+    "authors": "A Raza, M Ullah, R Khan, AA Anwar, MIU Haq, S Riaz"
+  },
+  {
+    "year": 2026,
+    "citations": null,
+    "title": "Domain Adaptation for Cross-Project Defect Prediction via Transfer-Contrastive Learning with Large Language Models",
+    "venue": "Algorithms",
+    "authors": "S Sahar, M Younas, S Riaz, R Khan, M Ullah, K Saleem"
+  },
+  {
+    "year": 2026,
+    "citations": null,
+    "title": "AI-Driven SMS Intelligence Framework for Detecting Fraud, Disinformation, and Threat Patterns in Pakistan’s Communication Networks",
+    "venue": "Applied Computational Intelligence and Soft Computing",
+    "authors": "M Zaman, M Ullah, R Khan, IU Khan, N Aslam, MI Aldossary, MIU Haq, et al."
+  },
+  {
+    "year": 2025,
+    "citations": 15,
+    "title": "Detecting malicious code variants using convolutional neural network (CNN) with transfer learning",
+    "venue": "PeerJ Computer Science",
+    "authors": "N Younas, S Riaz, S Ali, R Khan, F Ali, D Kwak"
+  },
+  {
+    "year": 2025,
+    "citations": 12,
+    "title": "Stacked LSTM model for contextual correlation detection among multiple emotions",
+    "venue": "IEEE Access",
+    "authors": "A Younas, S Riaz, S Ali, R Khan, M Ullah, D Kwak"
+  },
+  {
+    "year": 2024,
+    "citations": 24,
+    "title": "Sensors faults classification and faulty signals reconstruction using deep learning",
+    "venue": "IEEE Access",
+    "authors": "N Fatima, S Riaz, S Ali, R Khan, M Ullah, D Kwak"
+  },
+  {
+    "year": 2024,
+    "citations": 7,
+    "title": "Cybersecurity Challenges and Strategies for Safe Artificial General Intelligence",
+    "venue": "Future Tech Startups and Innovation in the Age of AI",
+    "authors": "W Akbar, M Ullah, T Hussain, MIU Haq, I Ullah, D Adhikari, R Khan"
+  },
+  {
+    "year": 2023,
+    "citations": 11,
+    "title": "Performance evaluation of deep learning models for leaf disease detection: A comparative study",
+    "venue": "International Conference on Computing, Mathematics and Engineering",
+    "authors": "W Akbar, A Soomro, M Ullah, MIU Haq, SU Khan, TA Shah"
+  },
+  {
+    "year": 2023,
+    "citations": 4,
+    "title": "Robust Counting in Overcrowded Scenes Using Batch-Free Normalized Deep ConvNet",
+    "venue": "Computer Systems Science and Engineering",
+    "authors": "S Zahir, RU Khan, M Ullah, M Ishaq, N Dilshad, A Ullah, MY Lee"
+  },
+  {
+    "year": 2023,
+    "citations": 4,
+    "title": "Vision Sensor Assisted Fire Detection in IoT Environment using ConvNext",
+    "venue": "Journal of Artificial Intelligence and Systems",
+    "authors": "S Zahir, AW Abbas, RU Khan, M Ullah"
+  },
+  {
+    "year": 2023,
+    "citations": 2,
+    "title": "Web search privacy evaluation metrics",
+    "venue": "Protecting User Privacy in Web Search Utilization",
+    "authors": "RU Khan, M Ullah, B Shafi"
+  },
+  {
+    "year": 2023,
+    "citations": 2,
+    "title": "A Survey on Performance Evaluation Mechanisms for Privacy-Aware Web Search Schemes",
+    "venue": "Protecting User Privacy in Web Search Utilization",
+    "authors": "RU Khan, M Ullah, B Shafi, I Ihsan"
+  },
+  {
+    "year": 2023,
+    "citations": 1,
+    "title": "SDSCCM: Secure Distributed System Communication for Cloud-Based Manufacturing",
+    "venue": "Protecting User Privacy in Web Search Utilization",
+    "authors": "D Javeed, T Gao, MS Saeed, RU Khan, Z Jamil"
+  },
+  {
+    "year": 2023,
+    "citations": 1,
+    "title": "State of the Art in Distributed Privacy-Preserving Protocols in Private Web Search",
+    "venue": "Protecting User Privacy in Web Search Utilization",
+    "authors": "M Ullah, AW Abbas, L Rukh, K Ullah, MIU Haq"
+  },
+  {
+    "year": 2023,
+    "citations": null,
+    "title": "IoT Based Indoor Monitoring Framework to Reduce the Effects of Passive Smoking",
+    "venue": "International Conference on Computing Technologies, Tools and Applications",
+    "authors": "H Ullah, JI Bangash, JU Rahman, R Khan, AW Khan, RU Din"
+  },
+  {
+    "year": 2023,
+    "citations": null,
+    "title": "Unveiling the Power of Deep Learning: A Trailblazing Review on Different Techniques used for Medical Image Segmentation Analysis",
+    "venue": "International Conference on Computing Technologies, Tools and Applications",
+    "authors": "SA Ullah, AW Abbas, M Ullah, R Khan, AU Rehman"
+  },
+  {
+    "year": 2023,
+    "citations": null,
+    "title": "Software Cost Estimation: A Comparative Study of COCOMO-II, Halstead and IVR Models",
+    "venue": "International Conference on Computing Technologies, Tools and Applications",
+    "authors": "I Ali, S Nawaz, M Ullah, R Khan, M Tariq, IU Din, A Khan, GR Khalil, et al."
+  },
+  {
+    "year": 2023,
+    "citations": null,
+    "title": "Speech Emotion Recognition using Diffusion Map-Based Machine Learning with Classification Technique",
+    "venue": "International Conference on Computing Technologies, Tools and Applications",
+    "authors": "M Siddique, R Khan, M Ullah; remaining author names differ between profiles"
+  },
+  {
+    "year": 2023,
+    "citations": null,
+    "title": "Protecting User Privacy in Web Search Utilization",
+    "venue": "IGI Global",
+    "authors": "RU Khan"
+  },
+  {
+    "year": 2022,
+    "citations": 64,
+    "title": "An effective deep learning approach for the classification of bacteriosis in peach leave",
+    "venue": "Frontiers in Plant Science",
+    "authors": "M Akbar, M Ullah, B Shah, RU Khan, T Hussain, F Ali, F Alenezi, I Syed, et al."
+  },
+  {
+    "year": 2022,
+    "citations": 12,
+    "title": "Tanz-Indicator: A Novel Framework for Detection of Perso-Arabic-Scripted Urdu Sarcastic Opinions",
+    "venue": "Wireless Communications and Mobile Computing",
+    "authors": "S Gul, RU Khan, M Ullah, R Aftab, A Waheed, TY Wu"
+  },
+  {
+    "year": 2022,
+    "citations": 10,
+    "title": "Profile Aware ObScure Logging (PaOSLo): A Web Search Privacy-Preserving Protocol to Mitigate Digital Traces",
+    "venue": "Security and Communication Networks",
+    "authors": "M Ullah, RU Khan, IU Khan, N Aslam, SS Aljameel, MI Ul Haq, MA Islam"
+  },
+  {
+    "year": 2022,
+    "citations": 5,
+    "title": "An ML-Based Classification Scheme for Analyzing the Social Network Reviews of Yemeni People",
+    "venue": "International Arab Journal of Information Technology",
+    "authors": "E Al-Buraihy, W Dan, R Khan, M Ullah"
+  },
+  {
+    "year": 2022,
+    "citations": 5,
+    "title": "SEAL: Semantically enriched authoring in LATEX—A model for scientific discourse",
+    "venue": "IEEE Access",
+    "authors": "I Ihsan, M Ullah, RU Khan, MI Uddin, A Alharbi, W Alosaimi"
+  },
+  {
+    "year": 2021,
+    "citations": 86,
+    "title": "EEWMP: An IoT-Based Energy-Efficient Water Management Platform for Smart Irrigation",
+    "venue": "Scientific Programming",
+    "authors": "R Ullah, AW Abbas, M Ullah, RU Khan, IU Khan, N Aslam, SS Aljameel"
+  },
+  {
+    "year": 2021,
+    "citations": 81,
+    "title": "Remote diagnosis and triaging model for skin cancer using EfficientNet and extreme gradient boosting",
+    "venue": "Complexity",
+    "authors": "IU Khan, N Aslam, T Anwar, SS Aljameel, M Ullah, R Khan, A Rehman, et al."
+  },
+  {
+    "year": 2021,
+    "citations": 78,
+    "title": "Acute myeloid leukemia (AML) detection using AlexNet model",
+    "venue": "Complexity",
+    "authors": "M Shaheen, R Khan, RR Biswal, M Ullah, A Khan, MI Uddin, M Zareei, et al."
+  },
+  {
+    "year": 2021,
+    "citations": 17,
+    "title": "IDBR: IoT enabled depth base routing method for underwater wireless sensor network",
+    "venue": "Journal of Sensors",
+    "authors": "U Farooq, M Ullah, RU Khan, A Alharbi, MI Uddin, MIU Haq, W Alosaimi"
+  },
+  {
+    "year": 2021,
+    "citations": 12,
+    "title": "Multi-group ObScure logging (MG-OSLo) A privacy-preserving protocol for private web search",
+    "venue": "IEEE Access",
+    "authors": "M Ullah, R Khan, MIU Haq, A Khan, W Alosaimi, MI Uddin, A Alharbi"
+  },
+  {
+    "year": 2021,
+    "citations": 11,
+    "title": "NN-QuPiD Attack: Neural Network-Based Privacy Quantification Model for Private Information Retrieval Protocols",
+    "venue": "Complexity",
+    "authors": "R Khan, M Ullah, A Khan, MI Uddin, M Al-Yahya"
+  },
+  {
+    "year": 2020,
+    "citations": 31,
+    "title": "USAD: An Intelligent System for Slang and Abusive Text Detection in PERSO-Arabic-Scripted Urdu",
+    "venue": "Complexity",
+    "authors": "NU Haq, M Ullah, R Khan, A Ahmad, A Almogren, B Hayat, B Shafi"
+  },
+  {
+    "year": 2020,
+    "citations": 22,
+    "title": "QuPiD Attack: Machine Learning-Based Privacy Quantification Mechanism for PIR Protocols in Health-Related Web Search",
+    "venue": "Scientific Programming",
+    "authors": "R Khan, A Ahmad, AO Alsayed, M Binsawad, MA Islam, M Ullah"
+  },
+  {
+    "year": 2020,
+    "citations": 9,
+    "title": "SiFSO: Fish Swarm Optimization-Based Technique for Efficient Community Detection in Complex Networks",
+    "venue": "Complexity",
+    "authors": "Y Ahmad, M Ullah, R Khan, B Shafi, A Khan, M Zareei, A Aldosary, et al."
+  },
+  {
+    "year": 2020,
+    "citations": 5,
+    "title": "On the Effectiveness of Private Information Retrieval Protocols",
+    "venue": "CUST — thesis",
+    "authors": "R Khan"
+  },
+  {
+    "year": 2020,
+    "citations": 5,
+    "title": "An efficient way of finding polarity of roman urdu reviews by using Boolean rules",
+    "venue": "Scalable Computing: Practice and Experience",
+    "authors": "H Sadia, M Ullah, T Hussain, N Gul, MF Hussain, N ul Haq, A Bakar"
+  },
+  {
+    "year": 2020,
+    "citations": 2,
+    "title": "ObScure Logging: A Framework to Protect and Evaluate the Web Search Privacy",
+    "venue": "CUST — thesis",
+    "authors": "M Ullah"
+  },
+  {
+    "year": 2020,
+    "citations": 1,
+    "title": "Knocking at Alternate Doors: Survey of Android-Based Smartphone Applications for Alternate Medicines",
+    "venue": "Mobile Devices and Smart Gadgets in Medical Sciences",
+    "authors": "R Khan, M Ullah, B Shafi, UB Orakzai, S Shafi"
+  },
+  {
+    "year": 2019,
+    "citations": 13,
+    "title": "ObSecure Logging (OSLo): a framework to protect and evaluate the web search privacy in health care domain",
+    "venue": "Journal of Medical Imaging and Health Informatics",
+    "authors": "M Ullah, MA Islam, R Khan, M Aleem, MA Iqbal"
+  },
+  {
+    "year": 2019,
+    "citations": 12,
+    "title": "Privacy Exposure Measure: A Privacy-Preserving Technique for Health-Related Web Search",
+    "venue": "Journal of Medical Imaging and Health Informatics",
+    "authors": "R Khan, MA Islam, M Ullah, M Aleem, MA Iqbal"
+  },
+  {
+    "year": 2018,
+    "citations": 2,
+    "title": "Minimization of Information Asymmetry Interference using Partially Overlapping Channel Allocation in Wireless Mesh Networks",
+    "venue": "IJACSA",
+    "authors": "S Shah, K Saeed, M Khan, R Khan; author lists differ between profiles"
+  },
+  {
+    "year": 2017,
+    "citations": 9,
+    "title": "Quantification of PIR protocols privacy",
+    "venue": "International Conference on Communication, Computing and Digital Systems",
+    "authors": "R Khan, MA Islam; author lists differ between profiles"
+  },
+  {
+    "year": 2016,
+    "citations": 10,
+    "title": "Revealing PIR protocols protected users",
+    "venue": "INTECH",
+    "authors": "R Khan, M Ullah, MA Islam"
+  },
+  {
+    "year": 2016,
+    "citations": 10,
+    "title": "Poshida, a protocol for private information retrieval",
+    "venue": "INTECH",
+    "authors": "M Ullah, R Khan, MA Islam"
+  },
+  {
+    "year": 2016,
+    "citations": 9,
+    "title": "Poshida II, a multi group distributed peer to peer protocol for private web search",
+    "venue": "FIT",
+    "authors": "M Ullah, R Khan, MA Islam"
+  },
+  {
+    "year": 2016,
+    "citations": 2,
+    "title": "The Performance evaluation of MANET Protocol under varying Pause time and Simulation Area",
+    "venue": "International Conference on Emerging Trends in Engineering, Management",
+    "authors": "M Ullah, R Khan; first author differs between profiles"
+  },
+  {
+    "year": 2016,
+    "citations": null,
+    "title": "De-Anonymizing User of Web and Social Network",
+    "venue": "C-BICS 2016",
+    "authors": "R Khan"
+  },
+  {
+    "year": 2016,
+    "citations": null,
+    "title": "Impact Assessment of Node Density over FSR and DSR",
+    "venue": "International Conference on Emerging Trends in Engineering, Management",
+    "authors": "J Naz, R Khan, M Ullah"
+  },
+  {
+    "year": 2015,
+    "citations": 37,
+    "title": "Roman Urdu opinion mining system (RUOMiS)",
+    "venue": "CSEIJ / arXiv:1501.01386",
+    "authors": "M Daud, R Khan, A Daud"
+  },
+  {
+    "year": 2013,
+    "citations": 9,
+    "title": "Conceptual Framework of Redundant Link Aggregation",
+    "venue": "CSEIJ",
+    "authors": "R Khan, S Ali"
+  }
+]
